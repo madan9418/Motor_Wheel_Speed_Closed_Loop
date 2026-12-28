@@ -1,0 +1,9 @@
+Objects/
+Listings/
+*.uvguix.*
+*.uvoptx
+*.log
+*.exe
+*.obj
+*.pdb
+.vscode/
